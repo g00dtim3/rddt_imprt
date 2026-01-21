@@ -1,0 +1,16 @@
+# Core Dependencies
+streamlit>=1.30.0
+praw>=7.7.0
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# Caching & Storage
+diskcache>=5.6.0
+
+# Utilities
+python-dotenv>=1.0.0
+tqdm>=4.65.0
+cryptography>=41.0.0
+
+# Additional
+requests>=2.31.0
